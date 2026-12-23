@@ -2,6 +2,8 @@
 
 Collects every product in a paginated online catalogue: name, price, currency, star rating, stock status, product URL and image URL. Saves one CSV and one formatted Excel file with filters and frozen headers.
 
+Need this for your own site? [Order it on Fiverr](https://www.fiverr.com/nchaves_1/do-python-web-scraping-and-deliver-clean-excel-or-csv-data), from USD 30.
+
 The demo target is [books.toscrape.com](https://books.toscrape.com), a public site built for scraping practice. It has 1,000 products on 50 pages.
 
 ## Run
